@@ -1,86 +1,159 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
 <head>
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-
-
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Página de Receitas</title>
-    <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Alice&display=swap" rel="stylesheet">
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Aprenda a preparar cupcake de café com chantilly: uma receita fácil, com rendimento de 12 porções.">
+  <meta name="theme-color" content="#f8f3eb">
+  <title>Cupcake de café com chantilly | Caderno de Receitas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div id="page">
-        <img src="assets/cupcakePOST.jpg" alt="Um cupcake com grãos de café e chantilly por cima">
-        <main>
-            <section id="about">
-                <h1>Cupcake de café com chantilly</h1>
-                <p>
-                    O bolinho perfeito para acompanhar o café de todos os dias. É
-                    muito fácio e ainda fica maravilhoso, com certeza vai imprecionar. faz e depois me conta o que achou! 
-                </p>
-                <p>
-                    Tento: 1h10 <br>
-                    Rendimento: 12 porções <br>
-                    Dificuldade: fácil
-                 </p>
-            </section>
-            <section id="ingredients">
-                <h2>Ingredientes</h2>
-                <ul>
-                   <LI>1 e 1/2 xícara de água morna</LI>
-                   <LI>1 colher de (sopa) de cafe'solúvel</LI>
-                   <LI>3 ovos </LI>
-                   <LI>1/2 xícara (chá) de óleo </LI>
-                   <LI>2 xícaras de (chá) de açúcar</LI>
-                   <LI>2/3 de xícara (chá) de chocolate em pó </LI>
-                   <LI>2 e 1/2 xícaras (chá) de farinha de trigo</LI>
-                   <LI>1 colher sopa de fermento em pó químico </LI>
-                   <LI>2 xicaras (chá) de chantilly pronto</LI>
-                        Grãos de café para decorar
-                   <LI>1 lata de leite condensado</LI>
-                   <LI>1 colher (sopa) de café solúvel</LI>
-                   <LI>1 coler (sopa) de chocolate em pó</LI>
-                   <LI>2 colheres (sopa) de manteiga </LI>
-                </ul>
-            </section>
-            <section id="preparation">
-                <h2>Modo de preraro</h2>
-                Prepare a base dos cupcakes:
-No liquidificador, coloque a água morna, o café solúvel, os ovos, o óleo, o açúcar e o chocolate em pó. Bata por cerca de 2 minutos, até obter uma mistura homogênea.
-<br> <br>
-Adicione os secos:
-Transfira a mistura para uma tigela e acrescente a farinha de trigo peneirada. Mexa bem com um fouet ou colher até a massa ficar lisa e uniforme.
-<br> <br>
-Finalize a massa:
-Acrescente o fermento em pó e misture delicadamente, apenas para incorporar.
-<br> <br>
-Asse os bolinhos:
-Distribua a massa em formas de cupcake com forminhas de papel, preenchendo até 2/3 da capacidade.
-Leve ao forno pré-aquecido a 180 °C por cerca de 25 a 30 minutos, ou até dourar e passar no teste do palito.
-Retire do forno e deixe esfriar completamente.
-<br> <br>
-Prepare o recheio/creme de café:
-Em uma panela, coloque o leite condensado, o café solúvel, o chocolate em pó e a manteiga.
-Leve ao fogo baixo, mexendo sempre, até engrossar e formar um creme (ponto de brigadeiro mole).
-Deixe esfriar.
-<br> <br>
-Monte os cupcakes:
-Faça um pequeno furo no centro de cada bolinho e recheie com o creme de café preparado.
-<br> <br>
-Decore:
-Cubra os cupcakes com chantilly pronto, usando um bico de confeitar, e finalize com grãos de café por cima para decorar.
-            </div>
-        </main>
-    </div>
+  <!-- Cabeçalho principal: identidade do site e navegação da receita. -->
+  <header class="site-header">
+    <a class="brand" href="#inicio" aria-label="Caderno de Receitas, início">
+      <span class="brand-mark" aria-hidden="true">✳</span>
+      <span>Caderno <strong>de Receitas</strong></span>
+    </a>
+    <nav aria-label="Navegação principal">
+      <a href="#receita">A receita</a>
+      <a href="#ingredientes">Ingredientes</a>
+      <a href="#preparo">Modo de preparo</a>
+    </nav>
+  </header>
 
-    <footer>
-        Feito por Thiago R. Silva
-    </footer>
+  <main id="inicio">
+    <!-- Apresentação da receita com a fotografia original do projeto. -->
+    <section class="hero" aria-labelledby="recipe-title">
+      <div class="hero-copy">
+        <span class="eyebrow"><span aria-hidden="true">☕</span> Doce pausa do dia</span>
+        <h1 id="recipe-title">Cupcake de café <em>com chantilly</em></h1>
+        <p class="hero-description">Massa fofinha com sabor de café, um creme delicado no recheio e uma cobertura leve de chantilly. Perfeito para acompanhar uma boa xícara de café.</p>
+        <a class="primary-link" href="#receita">Ver receita <span aria-hidden="true">↓</span></a>
+      </div>
+      <figure class="hero-image">
+        <img src="assets/cupcakePOST.jpg" alt="Cupcake de café decorado com chantilly e grãos de café">
+        <figcaption>Uma combinação especial para qualquer momento.</figcaption>
+      </figure>
+    </section>
+
+    <!-- Conteúdo detalhado da receita. -->
+    <article class="recipe-card" id="receita">
+      <div class="recipe-heading">
+        <div>
+          <span class="eyebrow">Receita em destaque</span>
+          <h2>Prepare em casa</h2>
+        </div>
+        <span class="difficulty"><span aria-hidden="true">●</span> Fácil</span>
+      </div>
+
+      <!-- Informações rápidas para ajudar no planejamento do preparo. -->
+      <div class="recipe-stats" aria-label="Informações da receita">
+        <div class="stat">
+          <span class="stat-icon" aria-hidden="true">◷</span>
+          <span class="stat-label">Tempo total</span>
+          <strong>1h10</strong>
+        </div>
+        <div class="stat">
+          <span class="stat-icon" aria-hidden="true">♧</span>
+          <span class="stat-label">Rendimento</span>
+          <strong>12 porções</strong>
+        </div>
+        <div class="stat">
+          <span class="stat-icon" aria-hidden="true">♡</span>
+          <span class="stat-label">Dificuldade</span>
+          <strong>Fácil</strong>
+        </div>
+      </div>
+
+      <div class="recipe-content">
+        <section class="ingredients" id="ingredientes" aria-labelledby="ingredients-title">
+          <div class="section-heading">
+            <span class="section-number">01</span>
+            <div>
+              <span class="eyebrow">Separe tudo</span>
+              <h2 id="ingredients-title">Ingredientes</h2>
+            </div>
+          </div>
+
+          <h3>Para a massa</h3>
+          <ul class="ingredient-list">
+            <li>1 e 1/2 xícara de água morna</li>
+            <li>1 colher (sopa) de café solúvel</li>
+            <li>3 ovos</li>
+            <li>1/2 xícara (chá) de óleo</li>
+            <li>2 xícaras (chá) de açúcar</li>
+            <li>2/3 de xícara (chá) de chocolate em pó</li>
+            <li>2 e 1/2 xícaras (chá) de farinha de trigo</li>
+            <li>1 colher (sopa) de fermento químico em pó</li>
+          </ul>
+
+          <h3>Para o creme e a cobertura</h3>
+          <ul class="ingredient-list">
+            <li>1 lata de leite condensado</li>
+            <li>1 colher (sopa) de café solúvel</li>
+            <li>1 colher (sopa) de chocolate em pó</li>
+            <li>2 colheres (sopa) de manteiga</li>
+            <li>2 xícaras (chá) de chantilly pronto</li>
+            <li>Grãos de café para decorar</li>
+          </ul>
+        </section>
+
+        <section class="preparation" id="preparo" aria-labelledby="preparation-title">
+          <div class="section-heading">
+            <span class="section-number">02</span>
+            <div>
+              <span class="eyebrow">Mãos à obra</span>
+              <h2 id="preparation-title">Modo de preparo</h2>
+            </div>
+          </div>
+
+          <ol class="steps">
+            <li>
+              <h3>Prepare a base</h3>
+              <p>No liquidificador, coloque a água morna, o café solúvel, os ovos, o óleo, o açúcar e o chocolate em pó. Bata por cerca de 2 minutos, até obter uma mistura homogênea.</p>
+            </li>
+            <li>
+              <h3>Adicione os ingredientes secos</h3>
+              <p>Transfira a mistura para uma tigela e acrescente a farinha de trigo peneirada. Mexa com um fouet ou colher até a massa ficar lisa e uniforme.</p>
+            </li>
+            <li>
+              <h3>Finalize a massa</h3>
+              <p>Acrescente o fermento em pó e misture delicadamente, apenas até incorporar.</p>
+            </li>
+            <li>
+              <h3>Asse os cupcakes</h3>
+              <p>Distribua a massa em formas de cupcake com forminhas de papel, preenchendo até 2/3 da capacidade. Leve ao forno preaquecido a 180 °C por cerca de 25 a 30 minutos, ou até passar no teste do palito. Deixe esfriar completamente.</p>
+            </li>
+            <li>
+              <h3>Prepare o creme de café</h3>
+              <p>Em uma panela, coloque o leite condensado, o café solúvel, o chocolate em pó e a manteiga. Leve ao fogo baixo, mexendo sempre, até engrossar e atingir o ponto de brigadeiro mole. Deixe esfriar.</p>
+            </li>
+            <li>
+              <h3>Recheie e decore</h3>
+              <p>Faça um pequeno furo no centro de cada bolinho e recheie com o creme de café. Cubra com chantilly usando um bico de confeitar e finalize com grãos de café.</p>
+            </li>
+          </ol>
+        </section>
+      </div>
+
+      <aside class="recipe-note">
+        <span class="note-icon" aria-hidden="true">✦</span>
+        <div>
+          <h3>Um toque especial</h3>
+          <p>Espere os cupcakes esfriarem completamente antes de colocar o chantilly. Assim, a cobertura mantém melhor sua textura.</p>
+        </div>
+      </aside>
+    </article>
+  </main>
+
+  <!-- Rodapé com identificação do projeto. -->
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="#inicio"><span class="brand-mark" aria-hidden="true">✳</span> Caderno <strong>de Receitas</strong></a>
+    <p>Feito com carinho por Thiago R. Silva.</p>
+  </footer>
 </body>
 </html>
